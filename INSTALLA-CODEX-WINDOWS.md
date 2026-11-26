@@ -1,6 +1,6 @@
 # Installa il pacchetto CertifiClaude in Codex su Windows
 
-Il pacchetto contiene Copy Genius con `ad-scraping`, Creative Strategist e Crea funnel.
+Il pacchetto contiene Copy Genius con `ad-scraping` e Video AI, Creative Strategist e Crea funnel.
 
 ## Per la persona
 
@@ -12,7 +12,7 @@ Scarica con curl.exe -sL -o "$env:TEMP\installa-codex.md" https://raw.githubuser
 
 Codex ti chiederà più volte di approvare dei comandi: sono i download e le scritture nella tua cartella utente, approvali.
 
-Alla fine chiudi e riapri Codex. Le skill si avviano scrivendo `$copy-genius`, `$ad-scraping`, `$creative-strategist` e `$crea-funnel`, oppure scegliendole da `/skills`.
+Alla fine chiudi e riapri Codex. Le skill si avviano scrivendo `$copy-genius`, `$video-ai`, `$ad-scraping`, `$creative-strategist` e `$crea-funnel`, oppure scegliendole da `/skills`.
 
 Per aggiornare tutto, incolla di nuovo lo stesso messaggio. I tuoi brand e i tuoi dati non vengono toccati.
 
@@ -72,7 +72,7 @@ Salta il mini test con un brand: la persona lo farà al primo uso.
 
 ### Passo 5 — Crea le skill di Codex
 
-In `%USERPROFILE%\.codex\skills\` crea quattro cartelle, ognuna con un file `SKILL.md`.
+In `%USERPROFILE%\.codex\skills\` crea cinque cartelle, ognuna con un file `SKILL.md`.
 
 **Importante:** scrivi ogni `SKILL.md` in UTF-8 senza BOM. Codex ignora i file in UTF-16 o con BOM, che sono quelli prodotti da `Out-File`, da `>` e da `Set-Content -Encoding UTF8` di PowerShell. Usa il tuo strumento di modifica dei file oppure `[System.IO.File]::WriteAllText(<percorso>, <testo>, (New-Object System.Text.UTF8Encoding $false))`.
 
@@ -96,10 +96,13 @@ Istruzioni: leggi ed esegui `%USERPROFILE%\.copynerd\creative-strategist\SKILL.m
 description: Dal copy già scritto alle pagine web impaginate, con immagini e controlli, fino alla pubblicazione su Cloudflare o al codice per un editor.
 Istruzioni: leggi ed esegui `%USERPROFILE%\.copynerd\copy-genius-certificlaude\plugins\crea-funnel\skills\crea-funnel\SKILL.md`. `${CLAUDE_SKILL_DIR}` e `<skill>` valgono quella cartella. `$ARGUMENTS` è quello che la persona ha scritto dopo il nome della skill. Il vault di Copy Genius è `%USERPROFILE%\Desktop\copy-genius\`. Le dipendenze si preparano al primo uso con `strumenti\prepara-ambiente.mjs`. Le chiavi restano in `%USERPROFILE%\.crea-funnel\segreti.env` e non passano mai dalla chat.
 
+**5) name: video-ai**
+Copia il file `codex/skills/video-ai/SKILL.md` dal checkout locale in `%USERPROFILE%\.codex\skills\video-ai\SKILL.md`. La skill apre la procedura video nello stesso vault di Copy Genius.
+
 ### Passo 6 — Controlla e riassumi
 
-Per ognuno dei quattro `SKILL.md` controlla che i primi tre byte siano `45 45 45`, cioè `---` senza BOM: `[System.IO.File]::ReadAllBytes(<percorso>)[0..2]`.
-Controlla anche che ogni percorso citato nei quattro `SKILL.md` esista davvero.
+Per ognuno dei cinque `SKILL.md` controlla che i primi tre byte siano `45 45 45`, cioè `---` senza BOM: `[System.IO.File]::ReadAllBytes(<percorso>)[0..2]`.
+Controlla anche che ogni percorso citato nei cinque `SKILL.md` esista davvero.
 Poi di' alla persona in poche righe cosa hai installato, dove, e cosa hai saltato.
 Ricordale di chiudere e riaprire Codex.
-Le skill si avviano scrivendo `$copy-genius`, `$ad-scraping`, `$creative-strategist` e `$crea-funnel`, oppure scegliendole da `/skills`.
+Le skill si avviano scrivendo `$copy-genius`, `$video-ai`, `$ad-scraping`, `$creative-strategist` e `$crea-funnel`, oppure scegliendole da `/skills`.

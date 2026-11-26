@@ -2,7 +2,13 @@
 
 Assistente di copywriting direct-response per Claude Code. Ti porta da brand + pubblico + offerta fino al copy finito (ads, advertorial, landing, VSL, email, upsell, libri), passando per ricerca di mercato e funnel brief.
 
-Si attiva con il comando `/copy-genius` dentro Claude Code.
+In Claude Code si attiva con `/copy-genius`. In Codex si attiva con `$copy-genius`; per la produzione video puoi usare anche `$video-ai`. Entrambi leggono lo stesso vault sul Desktop.
+
+Per installare o aggiornare Copy Genius e Video AI da **Codex su Mac, Linux o Windows**, incolla questa richiesta in Codex:
+
+```text
+Installa o aggiorna Copy Genius e Video AI seguendo https://raw.githubusercontent.com/copynerdai/copy-genius-certificlaude/main/codex/INSTALLA.md. Verifica che le skill siano disponibili nel mio vault didattico.
+```
 
 ---
 

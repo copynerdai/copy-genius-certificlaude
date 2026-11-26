@@ -44,6 +44,10 @@ Apri Claude Code, digita `/copy-genius`, e il sistema parte. Da quel momento puo
 - analizzare swipe e distillare note di strategia
 - **monitorare le ads della concorrenza** con `/ad-scraping` (vedi sotto)
 
+### Video AI dal copy approvato
+
+Dopo l’aggiornamento e l’avvio di `/copy-genius`, chiedi «Prepara il brief video dal copy approvato» oppure usa `/copy-genius:video-ai`. Claude ti guida nelle scelte di regia, prepara lo storyboard e ti fa provare una scena. Con il tuo via produce il lotto e monta l’MP4. Higgsfield genera le clip; puoi registrare la voce oppure usare una voce pronta di ElevenLabs. Il progetto, i materiali e le versioni restano nel tuo brand nel vault. [Guida Video AI](plugins/copy-genius/framework/skills/video-ai.md)
+
 ### Monitoraggio della concorrenza — `/ad-scraping`
 
 Il comando `/ad-scraping` legge la **Meta Ad Library** (l'archivio pubblico di trasparenza di Meta, senza login e senza account) e ti costruisce un archivio di quello che la concorrenza sta davvero girando: una scheda per creatività, un report settimanale con **cosa stanno testando adesso** e i **winner consolidati** (le ads attive da più di 30 giorni).

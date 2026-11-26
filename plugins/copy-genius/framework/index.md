@@ -93,6 +93,7 @@ Active operations. Each skill is a workflow file the orchestrator reads and exec
 | [deep-research](skills/deep-research.md) | Active | Market/audience/competitor/psychographic research; produces Unified Research Brief |
 | [strategist](skills/strategist.md) | Active | Phase 1 Discovery; produces the funnel brief |
 | [brand-creation](skills/brand-creation.md) | Active | Guided new-brand setup (interview + scraping the brand's own materials) |
+| [video-ai](skills/video-ai.md) | Active | From approved copy to a guided brief, reference frames, generated clips, optional ElevenLabs narration and versioned MP4 exports. |
 | [ad-scraping](skills/ad-scraping.md) | Active | Weekly competitive-ads monitoring on the Meta Ad Library (no login). Attiva con `/ad-scraping` o "monitora la concorrenza". Scrive l'archivio `monitoraggio/`. Dipendenze al primo uso: [setup](skills/ad-scraping/setup.md) |
 | [wiki-health-check](skills/wiki-health-check.md) | Active | On-demand diagnostic scan (broken links, orphan files, registry consistency, drift, banned phrases). Read-only; never modifies files |
 | [swipe-ingestion](skills/swipe-ingestion.md) | Active | Analyzes a proven piece into a swipe entry (CARD + segmented SKELETON + element extraction + index row); copywriter approves before save |

@@ -1,0 +1,16 @@
+{
+  "width": 720,
+  "height": 1280,
+  "fps": 30,
+  "scenes": [
+    {
+      "id": "S01",
+      "text": "Da dove vuoi partire domani?",
+      "video": {"type": "file", "file": "originali/scrivania.mp4"},
+      "audio": {"type": "file", "file": "originali/domanda.wav"},
+      "overlays": [
+        {"text": "Il foglio di domani", "position": "top", "start": 0, "end": 1}
+      ]
+    }
+  ]
+}

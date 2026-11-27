@@ -4,6 +4,14 @@ Assistente di copywriting direct-response per Claude Code. Ti porta da brand + p
 
 In Claude Code si attiva con `/copy-genius`. In Codex si attiva con `$copy-genius`; per la produzione video puoi usare anche `$video-ai`. Entrambi leggono lo stesso vault sul Desktop.
 
+Su **Mac** puoi installare Copy Genius completo e le skill per Codex direttamente dal Terminale:
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/copynerdai/copy-genius-certificlaude/main/codex/installa-mac.sh | /bin/bash
+```
+
+Il comando crea il vault sulla Scrivania. Per iniziare apri una nuova conversazione in Codex e scrivi `$copy-genius`.
+
 Per installare o aggiornare Copy Genius e Video AI da **Codex su Mac, Linux o Windows**, incolla questa richiesta in Codex:
 
 ```text

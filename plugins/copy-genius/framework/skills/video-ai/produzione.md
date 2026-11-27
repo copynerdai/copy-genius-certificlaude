@@ -47,6 +47,16 @@ Il file attivo è `brief/scene.json`. Parti dall’[esempio](example-plan.json),
 - Per generare il parlato usa `"audio":{"type":"tts","id":"ID_DELLA_VOCE","model":"eleven_multilingual_v2"}`. Il testo da leggere è il campo `text` della scena. Per usare un WAV esistente imposta `"audio":{"type":"file","file":"originali/S01.wav"}`.
 - Il piano può contenere sovraimpressioni e sottotitoli distinti, colori in formato `#RRGGBB`, rettangoli di evidenziazione, musica ed effetti. Inserisci i tempi in secondi dall’inizio della scena. Per il parlato scegli `"style":{"caption_timing":"speech"}` oppure fornisci `captions` con parole esatte e tempi già verificati. Per il riconoscimento della voce la lingua predefinita è l’italiano. Per altre lingue imposta per esempio `"language":"en"` a livello di piano. Il metodo proporzionale serve per le anteprime.
 
+**Dal brief ai file.** Usa il nome del parlante per selezionare la sorgente audio o il relativo ID ElevenLabs. Inserisci in `text` solo le parole pronunciate. Per un dialogo sintetico crea un segmento per cambio di voce (per esempio S03a e S03b). Riusa la stessa ripresa quando entrambi restano in campo. Se l’immagine cambia durante una battuta, conserva la continuità del parlato dividendo il materiale nei punti di montaggio.
+
+**Solo montaggio di un talking head.** Parti dalla registrazione nel progetto, individua le battute e usa lo stesso file con intervalli distinti. Questo frammento del piano usa tre secondi dal secondo 12, conserva la voce della ripresa e permette al montatore di allineare i sottotitoli al tratto scelto:
+
+```json
+{"id":"S02","text":"Guarda il primo campo.","video":{"type":"file","file":"originali/intervento.mp4","start":12},"audio":{"type":"none"},"duration":3}
+```
+
+Prova il tratto con il comando di campionamento video. Per sola voce su ripresa già parlata, ascolta il girato o estrai il relativo intervallo audio. Per un inserto con voce continua, estrai dal girato la porzione di parlato e assegnala come audio locale all’inserto. In un progetto interamente locale i comandi di campionamento e montaggio lavorano con i file del progetto.
+
 **Esempio di editing.** Alla scena che mostra il foglio puoi aggiungere i campi qui sotto. I valori spaziali del rettangolo sono frazioni dell’inquadratura. Regola i secondi sulla voce approvata per far entrare il riquadro e il suono sulla stessa parola.
 
 ```json

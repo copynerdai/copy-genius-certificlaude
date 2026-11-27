@@ -52,7 +52,7 @@ Apri Claude Code, digita `/copy-genius`, e il sistema parte. Da quel momento puo
 
 ### Video AI dal copy approvato
 
-Dopo l’aggiornamento e l’avvio di `/copy-genius`, chiedi «Prepara il brief video dal copy approvato» oppure usa `/copy-genius:video-ai`. Claude ti guida nelle scelte di regia, prepara lo storyboard e ti fa provare una scena. Con il tuo via produce il lotto e monta l’MP4. Higgsfield genera le clip; puoi registrare la voce oppure usare una voce pronta di ElevenLabs. Il progetto, i materiali e le versioni restano nel tuo brand nel vault. [Guida Video AI](plugins/copy-genius/framework/skills/video-ai.md)
+Dopo l’aggiornamento e l’avvio di `/copy-genius`, chiedi «Prepara il brief video dal copy approvato» oppure usa `/copy-genius:video-ai`. Con il copy pronto, la skill parte dalla reference o dallo stile descritto a parole. Prepara il documento di regia in quattro colonne con il parlante accanto a ogni battuta. Dopo la revisione ricava il piano e prepara una prova sulle nuove scene o sul girato da montare. Con il tuo via produce il lotto e monta l’MP4. Higgsfield genera le clip; puoi registrare la voce oppure usare una voce pronta di ElevenLabs. Il progetto, i materiali e le versioni restano nel tuo brand nel vault. [Guida Video AI](plugins/copy-genius/framework/skills/video-ai.md)
 
 ### Monitoraggio della concorrenza — `/ad-scraping`
 
